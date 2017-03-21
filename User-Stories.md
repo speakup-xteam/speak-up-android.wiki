@@ -2,7 +2,7 @@
 
 The following **required** functionality is completed:
 
-* [ ] User can **sign in by a register a account, or by Facebook / Google account**
+* [ ] User can **sign in by register a account, or by Facebook / Google account**
   * [ ] User can get new password if he forgot
 * [ ] User is required to do a exam to identify **his level ** for the first time sign in
   * [ ] Exam includes 10 multiple choice questions
